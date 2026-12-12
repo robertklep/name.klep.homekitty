@@ -196,5 +196,8 @@
   },
   "2.5.8": {
     "en": "Support thermostats with operational_state"
+  },
+  "2.5.9": {
+    "en": "Added support for (de)humidifiers"
   }
 }
